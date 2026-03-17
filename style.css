@@ -1,0 +1,77 @@
+/* Базові стилі */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Темна тема */
+    color: #e0e0e0;
+}
+
+header {
+    background-color: #1f1f1f;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 3px solid #ff4d4d; /* Червоний акцент */
+}
+
+header h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 2.5em;
+}
+
+/* Контейнер */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Гірід (плитка) */
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Картка машини */
+.car-card {
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+.car-card:hover {
+    transform: scale(1.03); /* Легке збільшення при наведенні */
+}
+
+.car-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 20px;
+}
+
+.car-info h3 {
+    margin: 0 0 10px 0;
+    color: #ff4d4d;
+}
+
+.car-info p {
+    font-size: 0.9em;
+    line-height: 1.5;
+    color: #bbbbbb;
+}
+
+/* Футер */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #1f1f1f;
+    margin-top: 50px;
+}
